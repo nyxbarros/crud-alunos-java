@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:id="@+id/scrollTabela"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- HorizontalScrollView permite rolar para o lado, já que são 5 colunas -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TableLayout
+                android:id="@+id/tableAlunos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:stretchColumns="*"
+                android:padding="10dp">
+
+                <!-- Cabeçalho da Tabela -->
+                <TableRow android:background="#CCCCCC">
+                    <TextView android:text="ID" android:padding="8dp" android:textStyle="bold" android:textColor="#000000"/>
+                    <TextView android:text="Nome" android:padding="8dp" android:textStyle="bold" android:textColor="#000000"/>
+                    <TextView android:text="CPF" android:padding="8dp" android:textStyle="bold" android:textColor="#000000"/>
+                    <TextView android:text="Telefone" android:padding="8dp" android:textStyle="bold" android:textColor="#000000"/>
+                    <TextView android:text="Curso" android:padding="8dp" android:textStyle="bold" android:textColor="#000000"/>
+                    <TextView android:text="Endereço" android:padding="8dp" android:textStyle="bold" android:textColor="#000000"/>
+                    <TextView android:text="Foto" android:textStyle="bold" android:textColor="#000000"/> <!-- Nova Coluna -->
+                </TableRow>
+
+                <!-- As linhas de dados serão inseridas aqui via Java -->
+
+            </TableLayout>
+        </HorizontalScrollView>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
